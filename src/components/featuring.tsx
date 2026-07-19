@@ -174,10 +174,10 @@ function Featuring() {
         title="Shack Style Boxes"
         description={
           <>
-            Freshly prepared Shack Style Boxes with unbeatable value to money, try anything from ranging from our Mixed Shack-Style Meat, Smash Donner Box, Hunger Buster Box, and Wing Wing Box. All of which come with a side and a drink.
+            Freshly prepared Shack Style Boxes with unbeatable value to money, try anything from ranging from our Mixed Shack-Style Meat, Smash Donner Box, Hunger Buster Box, and Wing Wing Box.
             <br />
             <br />
-            <span className="font-bold">Mixed Shack-Style Meat - £11.99</span>
+            <span className="font-bold">Mixed Shack-Style Meat - £12.99</span>
             <br />
             Shack-style lamb donner / grilled chicken, or mix topped with mix salad, coleslaw & finished with signature garlic and chilli sauce.
             <br />
@@ -187,12 +187,12 @@ function Featuring() {
             Served with signature burger, tender lamb donner, 3 grilled wings/3 Fried Tenders, a side, and a drink.
             <br />
             <br />
-            <span className="font-bold">Hunger Buster Box - £11.99</span>
+            <span className="font-bold">Hunger Buster Box - £12.99</span>
             <br />
             Half Chicken, 3 Grilled Wings, Pitta Bread, Mix Salad, Coleslaw and Drink
             <br />
             <br />
-            <span className="font-bold">Wing Wing Box - £11.99</span>
+            <span className="font-bold">Wing Wing Box - £12.99</span>
             <br />
             15 Grilled wings, Rice or chips, Mix Salad, Coleslaw and Drink
             <br />
